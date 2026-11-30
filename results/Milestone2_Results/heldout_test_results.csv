@@ -1,0 +1,2 @@
+Model,Split,Sessions,Threshold,Accuracy,Precision,Recall,F1-Score,ROC-AUC,Average Precision
+Threshold-Tuned Decision Tree,Held-out test,1831,0.65,0.8929546695794648,0.6415094339622641,0.7132867132867133,0.6754966887417219,0.9040747278611356,0.6497364153905191
