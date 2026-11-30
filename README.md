@@ -25,7 +25,7 @@ Our project explores traditional machine learning, ensemble learning, neural net
 
 ## Dataset
 
-We use the **[Online Shoppers Purchasing Intention Dataset](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset)** from the UCI Machine Learning Repository.
+We use the **Online Shoppers Purchasing Intention Dataset** from the UCI Machine Learning Repository.
 
 | Dataset Details | Value |
 |---|---|
@@ -104,14 +104,14 @@ The optimized neural network improved its validation F1-score from **0.6226 to 0
 
 ### 3. Additional Experiments
 
-We conducted further experiments to investigate model behaviour and limitations:
+We conducted further experiments to investigate model behaviour and limitations.
 
 | Experiment | Key Finding |
 |---|---|
 | L2 Regularization | Regularization did not improve the best neural network validation F1-score. |
 | PageValues Ablation | Removing PageValues substantially reduced model performance. |
 | Temporal Generalization | Performance decreased when evaluating models across different shopping periods. |
-| Threshold Optimization | Adjusting classification thresholds improved purchase detection and the precision–recall balance. |
+| Threshold Optimization | Adjusting classification thresholds improved purchase detection while changing the precision-recall trade-off. |
 
 These experiments demonstrate that feature availability, model complexity, class imbalance, and temporal generalization are important factors in purchase prediction.
 
@@ -164,28 +164,22 @@ The validation F1-score of 0.6799 and test F1-score of 0.6755 indicate consisten
 
 ## Project Notebooks
 
-### Milestone 1 — Baseline Implementation
+| Notebook | Description |
+|---|---|
+| `ShopInsight_Milestone(1).ipynb` | Original Milestone 1 implementation and baseline experiments |
+| `ShopInsight_Milestone1.ipynb` | Intermediate development version containing additional experiments |
+| `ShopInsight_Milestone2.ipynb` | Final cumulative implementation, optimization, and held-out test evaluation |
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ArshSaran/ShopInsight-AI/blob/main/notebooks/ShopInsight_Milestone1.ipynb)
-
-[View Milestone 1 Notebook](notebooks/ShopInsight_Milestone1.ipynb)
-
-### Milestone 2 — Advanced Models and Final Evaluation
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ArshSaran/ShopInsight-AI/blob/main/notebooks/ShopInsight_Milestone2.ipynb)
-
-[View Milestone 2 Notebook](notebooks/ShopInsight_Milestone2.ipynb)
-
-The Milestone 2 notebook contains the cumulative implementation across both milestones, including the original baseline models, advanced experiments, final model evaluation, and project conclusions.
+The Milestone 2 notebook contains the complete implementation across both milestones, including the original baseline models, advanced experiments, final model evaluation, and project conclusions.
 
 ## Project Reports and Results
 
-| Resource | Description |
+| Directory | Description |
 |---|---|
-| [Project Reports](reports/) | Project proposal and milestone reports |
-| [Milestone 1 Results](results/) | Baseline evaluation, feature ablation, class imbalance, and threshold experiments |
-| [Milestone 2 Results](results/Milestone2_Results/) | Advanced model comparisons, optimization results, additional experiments, and held-out test evaluation |
-| [Notebooks](notebooks/) | Complete implementation and experimental outputs |
+| `reports/` | Project proposal and milestone reports |
+| `results/` | Milestone 1 experimental results and visualizations |
+| `results/Milestone2_Results/` | Milestone 2 experimental results, advanced model comparisons, optimization results, and final test evaluation |
+| `notebooks/` | Complete implementation and experimental outputs |
 
 ## Project Structure
 
@@ -195,9 +189,12 @@ ShopInsight-AI/
 │   └── logo.png
 ├── data/
 ├── notebooks/
+│   ├── README.md
+│   ├── ShopInsight_Milestone(1).ipynb
 │   ├── ShopInsight_Milestone1.ipynb
 │   └── ShopInsight_Milestone2.ipynb
 ├── results/
+│   ├── README.md
 │   ├── Milestone 1 result files
 │   └── Milestone2_Results/
 ├── reports/
@@ -213,7 +210,7 @@ ShopInsight-AI/
 
 To reproduce our experiments:
 
-1. Open the Milestone 2 notebook using the Google Colab link.
+1. Open `notebooks/ShopInsight_Milestone2.ipynb` in Google Colab.
 2. Run all notebook cells in order.
 3. Review the model evaluation tables and visualizations.
 4. Generate and export the experiment results using the provided code.
@@ -224,15 +221,18 @@ The notebook includes dataset retrieval, preprocessing, model training, optimiza
 
 Across both milestones, we developed a purchase prediction pipeline and systematically compared traditional machine learning, ensemble learning, and neural network approaches.
 
-Our selected Decision Tree achieved a held-out test F1-score of **0.6755**, demonstrating consistent performance on unseen shopping sessions from the held-out split.
+Our selected Decision Tree achieved a held-out test F1-score of **0.6755** and an accuracy of **89.30%**, demonstrating consistent performance on unseen shopping sessions from the held-out split.
 
 The project highlights the importance of feature quality, class imbalance handling, model selection, threshold optimization, and reliable evaluation when applying artificial intelligence to e-commerce purchase prediction.
 
 ## References
 
-- Sakar, C., & Kastro, Y. (2018). Online Shoppers Purchasing Intention Dataset. UCI Machine Learning Repository. [https://doi.org/10.24432/C5F88Q](https://doi.org/10.24432/C5F88Q)
-- [Scikit-learn Documentation](https://scikit-learn.org/stable/)
-- [NumPy Documentation](https://numpy.org/doc/)
+- Sakar, C., & Kastro, Y. (2018). Online Shoppers Purchasing Intention Dataset. UCI Machine Learning Repository.
+- Scikit-learn Documentation.
+- NumPy Documentation.
+- Pandas Documentation.
+- Matplotlib Documentation.
+- Seaborn Documentation.
 
 ---
 
